@@ -1,0 +1,86 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<REPOSITORY
+   NAME="Siebel Repository"
+   UPDATED="01/21/2020 11:30:00"
+   UPDATED_BY="SADMIN"
+   CREATED="01/21/2020 11:01:09"
+   CREATED_BY="SADMIN"
+   FIO_PLACEHOLDER_FIO="TRUE">
+	<PROJECT
+	   ALLOW_OBJECT_LOCKING="Y"
+	   COMMENTS="NYJC 04/24/15: MMoore: Added for VPCR Enhancements"
+	   INACTIVE="N"
+	   LANGUAGE_LOCKED="ENU"
+	   LOCKED="Y"
+	   LOCKED_DATE="11/23/2026 06:28:34"
+	   NAME="NYJC VPCR Enhancements"
+	   UI_FREEZE="N"
+	   LOCKED_BY_NAME="SBABA"
+	   UPDATED="11/23/2026 06:28:34"
+	   UPDATED_BY="SBABA"
+	   CREATED="04/24/2015 18:07:03"
+	   CREATED_BY="SADMIN"
+	   FIO_PLACEHOLDER_FIO="TRUE">
+		<APPLET
+		   BUSINESS_COMPONENT="NYJC USER PROVISIONING VBC"
+		   CLASS="CSSFrame"
+		   COMMENTS="NYJC: SSASIDHARAN: 121026: Landing Applet for User Provisioning Page"
+		   DISABLE_DATALOSS_WARNING="N"
+		   HEIGHT="4"
+		   INACTIVE="N"
+		   NAME="NYJC User Provisioning Home Applet"
+		   NO_DELETE="Y"
+		   NO_INSERT="Y"
+		   NO_MERGE="Y"
+		   NO_UPDATE="Y"
+		   SCRIPTED="Y"
+		   TYPE="Standard"
+		   UPGRADE_BEHAVIOR="Preserve"
+		   WIDTH="2"
+		   UPDATED="12/17/2026 03:12:47"
+		   UPDATED_BY="SSASIDHARAN"
+		   CREATED="12/16/2026 01:48:51"
+		   CREATED_BY="SSASIDHARAN">
+			<APPLET_LOCALE
+			   APPLICATION_CODE="STD"
+			   INACTIVE="N"
+			   LANGUAGE_CODE="ENU"
+			   NAME="ENU-STD"
+			   REDO="N"
+			   TRANSLATE="Y"
+			   UPDATED="12/16/2026 01:48:52"
+			   UPDATED_BY="SSASIDHARAN"
+			   CREATED="12/16/2026 01:48:52"
+			   CREATED_BY="SSASIDHARAN">
+			</APPLET_LOCALE>
+			<APPLET_WEB_TEMPLATE
+			   INACTIVE="N"
+			   NAME="Edit"
+			   SEQUENCE="0"
+			   TYPE="Edit"
+			   WEB_TEMPLATE="SIAAppletFormGridLayout_NoMenu_NoLabel_DM"
+			   UPDATED="12/16/2026 01:48:52"
+			   UPDATED_BY="SSASIDHARAN"
+			   CREATED="12/16/2026 01:48:52"
+			   CREATED_BY="SSASIDHARAN">
+			</APPLET_WEB_TEMPLATE>
+		</APPLET>
+	</PROJECT>
+	<SBL_EXT_TYPE_DEF>
+		<TYPE
+		   NAME="Applet">
+			<ATTRIBUTE
+			   NAME="Responsive Flag">
+			</ATTRIBUTE>
+		</TYPE>
+		<TYPE
+		   NAME="Applet Web Template">
+			<ATTRIBUTE
+			   NAME="Ext Web Template">
+			</ATTRIBUTE>
+		</TYPE>
+	</SBL_EXT_TYPE_DEF>
+</REPOSITORY>
+
+
+

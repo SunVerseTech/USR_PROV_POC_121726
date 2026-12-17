@@ -1,0 +1,249 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<REPOSITORY
+   NAME="Siebel Repository"
+   UPDATED="01/21/2020 11:30:00"
+   UPDATED_BY="SADMIN"
+   CREATED="01/21/2020 11:01:09"
+   CREATED_BY="SADMIN"
+   FIO_PLACEHOLDER_FIO="TRUE">
+	<PROJECT
+	   ALLOW_OBJECT_LOCKING="Y"
+	   COMMENTS="NYJC 04/24/15: MMoore: Added for VPCR Enhancements"
+	   INACTIVE="N"
+	   LANGUAGE_LOCKED="ENU"
+	   LOCKED="Y"
+	   LOCKED_DATE="11/23/2026 06:28:34"
+	   NAME="NYJC VPCR Enhancements"
+	   UI_FREEZE="N"
+	   LOCKED_BY_NAME="SBABA"
+	   UPDATED="11/23/2026 06:28:34"
+	   UPDATED_BY="SBABA"
+	   CREATED="04/24/2015 18:07:03"
+	   CREATED_BY="SADMIN"
+	   FIO_PLACEHOLDER_FIO="TRUE">
+		<VIEW
+		   ADD_TO_HISTORY="Y"
+		   ADMIN_MODE_FLAG="N"
+		   BUSINESS_OBJECT="NYJC User Provisioning BO"
+		   COMMENTS="NYJC: SSASIDHARAN: 120726: Laning View"
+		   DISABLE_PDQ="N"
+		   DROP_SECTORS="3and7"
+		   EXPLICIT_LOGIN="N"
+		   INACTIVE="N"
+		   NAME="NYJC User Provisioning Landing View"
+		   NO_BORDERS="N"
+		   RESPONSIVE_FLAG="Y"
+		   SCREEN_MENU="Y"
+		   SECTOR0_APPLET="Employee Detail Applet"
+		   SECTOR1_APPLET="Employee Skill List Applet"
+		   SECTOR2_APPLET="Employee Skill Item List Applet"
+		   SECTOR3_APPLET="Employee Skill Item List Applet"
+		   SECTOR4_APPLET="Employee Detail Applet"
+		   SECTOR5_APPLET="Employee Skill List Applet"
+		   SECTOR6_APPLET="Employee Skill Item List Applet"
+		   SECTOR7_APPLET="Employee Skill Item List Applet"
+		   SECURE="N"
+		   THREAD_FIELD="Last Name"
+		   TITLE_-_STRING_REFERENCE="SBL_EMPLOYEE_SKILLS-1004224719-2BW"
+		   TYPE="Standard"
+		   UPGRADE_BEHAVIOR="Preserve"
+		   UPDATED="12/17/2026 03:16:54"
+		   UPDATED_BY="SSASIDHARAN"
+		   CREATED="12/08/2026 09:35:51"
+		   CREATED_BY="SSASIDHARAN"
+		   EXT_REC_TABLES="S_VIEW_RX">
+			<VIEW_LOCALE
+			   APPLICATION_CODE="STD"
+			   INACTIVE="N"
+			   LANGUAGE_CODE="ENU"
+			   NAME="ENU-STD"
+			   THREAD_TITLE="User Provisioning Home"
+			   TRANSLATE="Y"
+			   UPDATED="12/08/2026 09:35:54"
+			   UPDATED_BY="SSASIDHARAN"
+			   CREATED="12/08/2026 09:35:54"
+			   CREATED_BY="SSASIDHARAN">
+			</VIEW_LOCALE>
+			<VIEW_WEB_TEMPLATE
+			   INACTIVE="N"
+			   NAME="Base"
+			   USER_LAYOUT="N"
+			   WEB_TEMPLATE="View Detail (Parent with Pointer)"
+			   UPDATED="12/08/2026 09:35:52"
+			   UPDATED_BY="SSASIDHARAN"
+			   CREATED="12/08/2026 09:35:52"
+			   CREATED_BY="SSASIDHARAN">
+				<VIEW_WEB_TEMPLATE_ITEM
+				   APPLET="NYJC User Provisioning Home Applet"
+				   APPLET_MODE="Edit"
+				   EXTENSION_FLAG="N"
+				   INACTIVE="N"
+				   ITEM_IDENTIFIER="1"
+				   MARKUP_LANGUAGE="HTML"
+				   NAME="NYJC User Provisioning Home Applet"
+				   UPDATED="12/08/2026 09:35:52"
+				   UPDATED_BY="SSASIDHARAN"
+				   CREATED="12/08/2026 09:35:52"
+				   CREATED_BY="SSASIDHARAN">
+				</VIEW_WEB_TEMPLATE_ITEM>
+			</VIEW_WEB_TEMPLATE>
+		</VIEW>
+		<VIEW
+		   ADD_TO_HISTORY="Y"
+		   ADMIN_MODE_FLAG="N"
+		   BUSINESS_OBJECT="Employee"
+		   COMMENTS="NYJC: SSASIDHARAN: 102326: Employee User Provisioning Applet"
+		   DISABLE_PDQ="N"
+		   DROP_SECTORS="1and5"
+		   EXPLICIT_LOGIN="N"
+		   HELP_IDENTIFIER="ID_VIEW_EMPLOYEE_LIST"
+		   INACTIVE="N"
+		   NAME="NYJC User Provisioning View"
+		   NO_BORDERS="N"
+		   RESPONSIVE_FLAG="Y"
+		   SCREEN_MENU="Y"
+		   SECTOR0_APPLET="Employee List Applet"
+		   SECTOR1_APPLET="Employee List Applet"
+		   SECTOR2_APPLET="Employee Detail Applet"
+		   SECTOR3_APPLET="Employee Detail Applet"
+		   SECTOR4_APPLET="Employee List Applet"
+		   SECTOR5_APPLET="Employee List Applet"
+		   SECTOR6_APPLET="Employee Detail Applet"
+		   SECTOR7_APPLET="Employee Detail Applet"
+		   SECURE="N"
+		   STATUS_TEXT_-_STRING_REFERENCE="SBL_ALLOW_ADMINISTRATORS_TO_MANAGE_EMPLOYEE_INFORMATION-1004224336-00K"
+		   THREAD_APPLET="NYJC User Provisioning Applet"
+		   THREAD_FIELD="Last Name"
+		   THREAD_TITLE_-_STRING_REFERENCE="SBL_EMPLOYEE-1004224501-0ST"
+		   TITLE_-_STRING_REFERENCE="SBL_EMPLOYEE_ADMINISTRATION-1004224718-2B9"
+		   TYPE="Standard"
+		   UPGRADE_BEHAVIOR="Preserve"
+		   VISIBILITY_APPLET="NYJC User Provisioning Applet"
+		   UPDATED="12/08/2026 09:35:51"
+		   UPDATED_BY="SSASIDHARAN"
+		   CREATED="11/20/2026 01:30:52"
+		   CREATED_BY="SSASIDHARAN"
+		   EXT_REC_TABLES="S_VIEW_RX">
+			<VIEW_REPORT
+			   COMMENTS="8.0 RC"
+			   INACTIVE="N"
+			   NAME="Agent Roles and Responsibilities"
+			   REPORT="Agent Roles and Responsibilities"
+			   SEQUENCE="1"
+			   UPDATED="11/20/2026 01:30:54"
+			   UPDATED_BY="SSASIDHARAN"
+			   CREATED="11/20/2026 01:30:54"
+			   CREATED_BY="SSASIDHARAN">
+			</VIEW_REPORT>
+			<VIEW_REPORT
+			   COMMENTS="8.0 RC"
+			   INACTIVE="N"
+			   NAME="Employee List - Current Query"
+			   REPORT="Employee List - Current Query"
+			   SEQUENCE="2"
+			   STATUS_TEXT_-_STRING_REFERENCE="SBL_PREPARE_EMPLOYEE_SUMMARY_REPORT-1004230701-065"
+			   UPDATED="11/20/2026 01:30:54"
+			   UPDATED_BY="SSASIDHARAN"
+			   CREATED="11/20/2026 01:30:54"
+			   CREATED_BY="SSASIDHARAN">
+			</VIEW_REPORT>
+			<VIEW_WEB_TEMPLATE
+			   INACTIVE="N"
+			   NAME="Base"
+			   USER_LAYOUT="N"
+			   WEB_TEMPLATE="View Detail (Parent with Pointer)"
+			   UPDATED="11/20/2026 01:30:53"
+			   UPDATED_BY="SSASIDHARAN"
+			   CREATED="11/20/2026 01:30:53"
+			   CREATED_BY="SSASIDHARAN">
+				<VIEW_WEB_TEMPLATE_ITEM
+				   APPLET="Employee Detail Applet"
+				   APPLET_MODE="Edit"
+				   EXTENSION_FLAG="N"
+				   INACTIVE="N"
+				   ITEM_IDENTIFIER="2"
+				   MARKUP_LANGUAGE="HTML"
+				   NAME="Employee Detail Applet"
+				   UPDATED="12/17/2026 02:16:03"
+				   UPDATED_BY="SSASIDHARAN"
+				   CREATED="12/16/2026 02:18:05"
+				   CREATED_BY="SSASIDHARAN">
+				</VIEW_WEB_TEMPLATE_ITEM>
+				<VIEW_WEB_TEMPLATE_ITEM
+				   APPLET="Employee List Applet"
+				   APPLET_MODE="Edit List"
+				   EXTENSION_FLAG="N"
+				   INACTIVE="N"
+				   ITEM_IDENTIFIER="1"
+				   MARKUP_LANGUAGE="HTML"
+				   NAME="Employee List Applet"
+				   UPDATED="12/17/2026 02:17:03"
+				   UPDATED_BY="SSASIDHARAN"
+				   CREATED="12/08/2026 09:35:52"
+				   CREATED_BY="SSASIDHARAN">
+				</VIEW_WEB_TEMPLATE_ITEM>
+				<VIEW_WEB_TEMPLATE_ITEM
+				   APPLET="NYJC User Provisioning Applet"
+				   APPLET_MODE="Edit"
+				   EXTENSION_FLAG="N"
+				   INACTIVE="Y"
+				   ITEM_IDENTIFIER="1"
+				   MARKUP_LANGUAGE="HTML"
+				   NAME="NYJC User Provisioning Applet"
+				   UPDATED="12/16/2026 02:10:26"
+				   UPDATED_BY="SSASIDHARAN"
+				   CREATED="11/20/2026 01:30:53"
+				   CREATED_BY="SSASIDHARAN">
+				</VIEW_WEB_TEMPLATE_ITEM>
+				<VIEW_WEB_TEMPLATE_ITEM
+				   APPLET="NYJC User Provisioning Home Applet"
+				   APPLET_MODE="Edit"
+				   EXTENSION_FLAG="N"
+				   INACTIVE="Y"
+				   ITEM_IDENTIFIER="1"
+				   MARKUP_LANGUAGE="HTML"
+				   NAME="NYJC User Provisioning Home Applet"
+				   UPDATED="12/17/2026 02:16:15"
+				   UPDATED_BY="SSASIDHARAN"
+				   CREATED="12/16/2026 02:10:26"
+				   CREATED_BY="SSASIDHARAN">
+				</VIEW_WEB_TEMPLATE_ITEM>
+			</VIEW_WEB_TEMPLATE>
+		</VIEW>
+	</PROJECT>
+	<SBL_EXT_TYPE_DEF>
+		<TYPE
+		   NAME="View">
+			<ATTRIBUTE
+			   NAME="Responsive Flag">
+			</ATTRIBUTE>
+		</TYPE>
+		<TYPE
+		   NAME="View Web Template Item">
+			<ATTRIBUTE
+			   NAME="Ext Expression">
+			</ATTRIBUTE>
+			<ATTRIBUTE
+			   NAME="Group Name">
+			</ATTRIBUTE>
+			<ATTRIBUTE
+			   NAME="Html Attr">
+			</ATTRIBUTE>
+			<ATTRIBUTE
+			   NAME="Sequence">
+			</ATTRIBUTE>
+			<ATTRIBUTE
+			   NAME="Tmpl Item Holder Name">
+			</ATTRIBUTE>
+			<ATTRIBUTE
+			   NAME="Type">
+			</ATTRIBUTE>
+			<ATTRIBUTE
+			   NAME="Web Tmpl Name">
+			</ATTRIBUTE>
+		</TYPE>
+	</SBL_EXT_TYPE_DEF>
+</REPOSITORY>
+
+
+
